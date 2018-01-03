@@ -10,3 +10,6 @@ Unlike simple requests (discussed above), "preflighted" requests first send an H
 
 It uses methods other than GET, HEAD or POST. Also, if POST is used to send request data with a Content-Type other than application/x-www-form-urlencoded, multipart/form-data, or text/plain, e.g. if the POST request sends an XML payload to the server using application/xml or text/xml, then the request is preflighted.
 It sets custom headers in the request (e.g. the request uses a header such as X-PINGOTHER)
+
+---
+
