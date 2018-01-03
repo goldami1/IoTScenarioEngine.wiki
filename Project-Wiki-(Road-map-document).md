@@ -1,6 +1,6 @@
 Welcome to the IoT Scenario Engine Project wiki (road map document)!
 
-Json/Object Serialization/Deserialization issue
+Json/Object Serialization/Deserialization issue No. 1
 =================================================
 __*Issue*__:
 On POST, request becomes OPTIONS when setting headers.
@@ -13,7 +13,7 @@ It sets custom headers in the request (e.g. the request uses a header such as X-
 
 ---
 
-__*DB connection in a web project includes Tomcat (and possibly Maven as well):*__
+DB connection in a web project includes Tomcat (and possibly Maven as well):
 ==================================================================================
 __*Issue*__:
 While using db connection to mysql server (w/ j5 oracle connector) - connector's class can't be loaded.
@@ -26,4 +26,11 @@ __*Explanation & path to solution*__:
 
 ---
 
+Json/Object Serialization/Deserialization issue No. 2
+=================================================
+__*Issue*__:
+Partial serialization or no serialization at all(!)
 
+__*Explanation & path to solution*__:
+Json serializers work __with__ automatically generated setters and getters.
+Thus, syntax should be accurate such that serialization would work correctly. (There's use of getters setters. However, no use of ctors.)
