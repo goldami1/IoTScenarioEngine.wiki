@@ -13,3 +13,17 @@ It sets custom headers in the request (e.g. the request uses a header such as X-
 
 ---
 
+__*DB connection in a web project includes Tomcat (and possibly Maven as well):*__
+==================================================================================
+__*Issue*__:
+While using db connection to mysql server (w/ j5 oracle connector) - connector's class can't be loaded.
+Thus, its functionality is unavailable.
+
+__*Explanation & path to solution*__:
+* Project includes Tomcat, should have the jar file of the connector inside tomcat's lib path.
+* Project having Maven and Tomcat, should have the J5 connector dependency in its pom file.
+* Duplicates of jars can lead to project crash or thrown exceptions. make sure jar is included only in one place.
+
+---
+
+
